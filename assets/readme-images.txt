@@ -1,0 +1,1 @@
+Neste projeto as imagens são placeholders SVG inline. Substitua por imagens reais na pasta assets/img.

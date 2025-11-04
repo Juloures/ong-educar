@@ -1,0 +1,32 @@
+/* Buttons */
+.btn{font-size:var(--font-size-md);padding:10px 16px;border-radius:10px;border:0;cursor:pointer;background:transparent}
+.btn-primary{background:linear-gradient(90deg,var(--primary-600),var(--primary-500));color:white;box-shadow:0 6px 18px rgba(123,63,230,.18)}
+.btn-outline{border:1px solid var(--primary-600);color:var(--primary-600);background:transparent}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+
+/* Form */
+.form{background:white;padding:var(--space-16);border-radius:var(--radius);box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.grid-form{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-16)}
+.field{display:flex;flex-direction:column}
+.field input, .field textarea{padding:10px;border-radius:8px;border:1px solid #ddd;font-size:var(--font-size-md)}
+.field-error{color:var(--danger);font-size:var(--font-size-sm);min-height:1em}
+
+/* Single column forms on small screens */
+@media (max-width: 768px){ .grid-form{grid-template-columns:1fr} }
+
+/* Badges and tags */
+.badge{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--primary-50);color:var(--primary-700);font-size:13px}
+.badge.secondary{background:var(--accent-200);color:var(--accent-500)}
+
+/* Modal */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.45);padding:var(--space-16)}
+.modal[aria-hidden="false"], .modal.open{display:flex}
+.modal-panel{background:white;padding:var(--space-16);border-radius:12px;max-width:640px;width:100%;position:relative}
+.modal-close{position:absolute;right:8px;top:8px;border:0;background:transparent;font-size:22px;cursor:pointer}
+
+/* Toast */
+.toast{position:fixed;right:var(--space-16);bottom:var(--space-16);min-width:200px;max-width:320px;padding:12px;border-radius:12px;background:var(--neutral-900);color:white;display:none}
+.toast.show{display:block}
+
+/* Card actions */
+.card-actions{display:flex;gap:var(--space-8);margin-top:var(--space-16);align-self:flex-end}

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ONG Educar - Transformando Vidas</title>
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body class="theme-root">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">ONG Educar</a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <button id="nav-toggle" class="nav-toggle" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+          <span class="hamburger"></span>
+        </button>
+        <ul id="menu" class="menu">
+          <li><a href="index.html">Início</a></li>
+          <li class="has-sub">
+            <a href="#">Projetos</a>
+            <ul class="submenu">
+              <li><a href="projects.html">Em andamento</a></li>
+              <li><a href="#">Concluídos</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">Sobre</a></li>
+          <li><a href="contact.html">Contato</a></li>
+          <li><button class="btn btn-primary" id="donate">Doar</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Aprender transforma. Educação para todos.</h1>
+          <p class="lead">Programas gratuitos, oficinas e acompanhamento escolar para crianças e jovens.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Conheça os projetos</a>
+            <a class="btn btn-outline" href="contact.html">Seja voluntário</a>
+          </div>
+        </div>
+        <div class="hero-image" role="img" aria-label="Crianças estudando">
+          <!-- Placeholder SVG illustration -->
+          <svg width="100%" height="100%" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <rect width="600" height="400" rx="12" fill="var(--neutral-100)"/>
+            <g transform="translate(40,40)" fill="none" stroke="var(--primary-600)" stroke-width="3">
+              <circle cx="100" cy="80" r="40" fill="var(--accent-200)"/>
+              <rect x="200" y="40" width="180" height="120" rx="12" fill="var(--primary-50)"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="container section">
+      <h2>Projetos em destaque</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-body">
+            <h3 class="card-title">Apoio Escolar</h3>
+            <p>Atendimento semanal com reforço de matérias e orientação pedagógica.</p>
+            <div class="tags">
+              <span class="badge">Infantil</span>
+              <span class="badge secondary">Reforço</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="btn">Saiba mais</button>
+            <button class="btn btn-outline">Inscrever</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <h3 class="card-title">Oficinas de Tecnologia</h3>
+            <p>Introdução à programação e uso seguro da internet para adolescentes.</p>
+            <div class="tags">
+              <span class="badge">Adolescentes</span>
+              <span class="badge secondary">Tec</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="btn">Saiba mais</button>
+            <button class="btn btn-outline">Inscrever</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <h3 class="card-title">Leitura na Comunidade</h3>
+            <p>Rodas de leitura e bibliotecas comunitárias móveis.</p>
+            <div class="tags">
+              <span class="badge">Comunidade</span>
+              <span class="badge secondary">Cultura</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="btn">Saiba mais</button>
+            <button class="btn btn-outline">Inscrever</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2>Apoie nosso trabalho</h2>
+      <form id="donation-form" class="form grid-form" novalidate>
+        <div class="field">
+          <label for="name">Nome</label>
+          <input id="name" name="name" required minlength="3" />
+          <small class="field-error" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <label for="email">E‑mail</label>
+          <input id="email" name="email" type="email" required />
+          <small class="field-error" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <label for="amount">Valor (R$)</label>
+          <input id="amount" name="amount" type="number" min="10" required />
+          <small class="field-error" aria-live="polite"></small>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Doar</button>
+          <button class="btn btn-outline" type="reset">Limpar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> ONG Educar — Educação para todos.</p>
+      <div class="footer-links">
+        <a href="#">Política de privacidade</a>
+        <a href="#">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal template -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-panel" role="document">
+      <button class="modal-close" id="modal-close" aria-label="Fechar">×</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contato — ONG Educar</title>
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/utilities.css">
+</head>
+<body class="theme-root">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">ONG Educar</a>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Fale conosco</h1>
+    <form id="contact-form" class="form grid-form" novalidate>
+      <div class="field">
+        <label for="cname">Nome</label>
+        <input id="cname" name="name" required minlength="3" />
+        <small class="field-error" aria-live="polite"></small>
+      </div>
+      <div class="field">
+        <label for="cemail">E‑mail</label>
+        <input id="cemail" name="email" type="email" required />
+        <small class="field-error" aria-live="polite"></small>
+      </div>
+      <div class="field">
+        <label for="message">Mensagem</label>
+        <textarea id="message" name="message" required rows="6"></textarea>
+        <small class="field-error" aria-live="polite"></small>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-primary" type="submit">Enviar</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© ONG Educar</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
